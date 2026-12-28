@@ -1,4 +1,4 @@
-<h1 align="center">DCFPose: Model-Free 6D Pose Estimation via 3D Registration<br>with Distance-Color Fields</h1>
+<h1 align="center">Model-Free 6D Pose Estimation via 3D Registration<br>with Distance-Color Fields</h1>
 
 <p align="center">
   <img alt="Python 3.9" src="https://img.shields.io/badge/python-3.9-3776AB?logo=python&logoColor=white">
@@ -19,7 +19,7 @@
   <img src="assets/teaser.jpg" width="62%" alt="Reference view, our estimate and the ground truth for a hand-held object in a new scene, a heavily occluded object and a pair with low overlap">
 </p>
 
-Official code of **DCFPose**. Given **one RGB-D reference view** of an unseen object and an RGB-D
+Official code of **DCF-SAC**. Given **one RGB-D reference view** of an unseen object and an RGB-D
 query view, the method estimates the 6D pose of the object in the query, without a CAD model and
 without training on the object. The reference is reconstructed into a complete textured mesh, so
 the pose can be estimated even when the query shows a side of the object the reference does not.
