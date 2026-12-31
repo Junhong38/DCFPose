@@ -1,4 +1,4 @@
-<h1 align="center">Model-Free 6D Pose Estimation via 3D Registration<br>with Distance-Color Fields</h1>
+<h1 align="center">Model-Free 6D Pose Estimation<br>via 3D Registration with Distance-Color Fields</h1>
 
 <p align="center">
   <img alt="Python 3.9" src="https://img.shields.io/badge/python-3.9-3776AB?logo=python&logoColor=white">
